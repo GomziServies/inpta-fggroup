@@ -43,7 +43,7 @@ function Footer() {
                 Sumul dairy road, Katargam, Surat-395004
               </p>
               <p className="mb-2">
-                <i className="fa fa-phone-alt me-3"></i>+91 63540 51487
+                <i className="fa fa-phone-alt me-3"></i>+91 88668 42520
               </p>
               <p className="mb-2">
                 <i className="fa fa-envelope me-3"></i>
@@ -55,7 +55,7 @@ function Footer() {
               <div className="d-flex pt-2">
                 <Link
                   className="btn btn-outline-light btn-social"
-                  to="https://api.whatsapp.com/send?phone=916354051487&text=Hello%2C%20I%20want%20to%20know%20more%20about%20INPTA%20accreditation%20service."
+                  to="https://api.whatsapp.com/send?phone=918866842520&text=Hello%2C%20I%20want%20to%20know%20more%20about%20INPTA%20accreditation%20service."
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="WhatsApp"
